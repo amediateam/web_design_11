@@ -1,4 +1,4 @@
-name: Recovery V2
+name: Recovery V3
 on:
   push:
     branches: ['recovery/production-audit']
@@ -7,9 +7,9 @@ permissions:
   contents: read
   actions: read
 jobs:
-  scaffold:
+  recovery:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,26 +19,21 @@ jobs:
       - run: npm run test
       - run: npm run typecheck
       - run: npm run build
-  public-evidence:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - name: Preserve exact V1 artifact
+      - name: Preserve exact V2 and nested V1
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p evidence/generated
-          gh api repos/amediateam/web_design_11/actions/artifacts/16862466988/zip > evidence/generated/v1-original.zip
+          gh api repos/amediateam/web_design_11/actions/artifacts/16861963836/zip > evidence/generated/v2-original.zip
+          echo 'ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9  evidence/generated/v2-original.zip' | sha256sum -c -
+          unzip -o evidence/generated/v2-original.zip -d evidence/generated
           echo '85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827  evidence/generated/v1-original.zip' | sha256sum -c -
-          unzip -p evidence/generated/v1-original.zip production-audit.json > evidence/generated/v1-production-audit.json
-      - run: node scripts/audit-v2.mjs evidence/generated/v1-production-audit.json
+      - run: node scripts/audit-v3.mjs
+      - run: npx playwright install chromium --with-deps
+      - run: node scripts/browser-v3.mjs
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: comma-v2-production-analysis
+          name: comma-v3-scene-evidence
           path: evidence/generated/
           if-no-files-found: error

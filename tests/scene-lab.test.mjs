@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {clamp,progress,interpolate,dragPosition,createFrameController} from '../src/runtime/scene-lab.mjs';
+test('clamps normalized progress',()=>{assert.equal(progress(-10,100),0);assert.equal(progress(50,100),.5);assert.equal(progress(200,100),1);assert.throws(()=>progress(0,0))});
+test('interpolation is bounded and preserves endpoints',()=>{for(const t of [-1,0,.25,.5,1,2])assert.equal(interpolate(10,30,t),10+20*clamp(t,0,1))});
+test('drag stays inside resized parent',()=>{assert.deepEqual(dragPosition({x:20,y:30},{x:400,y:-50},{width:100,height:80},{width:40,height:30}),{x:60,y:0});assert.deepEqual(dragPosition({x:20,y:30},{x:0,y:0},{width:10,height:10},{width:40,height:30}),{x:0,y:0})});
+function harness(){let next=0,time=0;const pending=new Map(),frames=[];const c=createFrameController({request:fn=>{pending.set(++next,fn);return next},cancel:id=>pending.delete(id),now:()=>time,onFrame:p=>frames.push(p),duration:100});return {c,pending,frames,step:t=>{time=t;for(const [id,fn] of [...pending]){pending.delete(id);fn(t)}}}}
+test('RAF lifecycle completes without extra frame',()=>{const h=harness();h.c.begin();h.step(25);h.step(100);assert.deepEqual(h.frames,[.25,1]);assert.equal(h.pending.size,0);assert.equal(h.c.isActive(),false)});
+test('restart and stop prevent duplicate callbacks',()=>{const h=harness();h.c.begin();h.c.begin();assert.equal(h.pending.size,1);h.c.stop();h.step(100);assert.deepEqual(h.frames,[]);assert.equal(h.pending.size,0)});
