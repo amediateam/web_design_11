@@ -285,13 +285,14 @@
     "measurementIntegrity": "PASS",
     "queue": "PASS",
     "tokenEvidence": "PASS_SAMPLED",
-    "candidateIntegration": "PENDING",
+    "candidateIntegration": "PASS_SAMPLED_10_OF_12",
     "originalAlgorithm": "HOLD",
     "sceneIntegration": "HOLD",
     "originalMotion": "HOLD",
     "responsiveParity": "HOLD",
     "visualParity": "HOLD",
-    "fullV3Acceptance": "HOLD"
+    "fullV3Acceptance": "HOLD",
+    "guardedIntegration": "PENDING_CI"
   },
   "candidate": {
     "commit": "e66504716c01798b5ec481233eff23b8c46d1832",
@@ -307,5 +308,105 @@
     "No evidence of numerical timing semantics in sampled target controllers.",
     "Original browser reduced-motion snapshots do not prove animation parity.",
     "No production deploy."
-  ]
+  ],
+  "closing": {
+    "run": 49516384645,
+    "commit": "e66504716c01798b5ec481233eff23b8c46d1832",
+    "artifact": {
+      "id": 16866397875,
+      "bytes": 4821411,
+      "sha256": "fd19bd5d2238cf271f10c45d56ecb275db1a4f8dcd6ea641e5906412ccc04e35",
+      "verified": true,
+      "nestedVerified": 4
+    },
+    "summary": {
+      "checks": 110,
+      "pass": 110,
+      "comparisons": 12,
+      "integrity": 12,
+      "tokenPass": 12,
+      "headerImproved": 12,
+      "fullMAEImproved": 12,
+      "fullSSIMImproved": 10,
+      "baselineIdentical": 12,
+      "errors": 0,
+      "originalRequests": 0
+    },
+    "independent": {
+      "hashchecks": 48,
+      "metricSets": 60,
+      "maxError": 1.4421797089880783e-12,
+      "baselineDriftPixels": 0,
+      "totalPixels": 9265440
+    },
+    "averages": {
+      "headerMAEBefore": 42.65083171535996,
+      "headerMAEAfter": 20.893989171848748,
+      "maeBefore": 26.820288105117157,
+      "maeAfter": 21.533982171137385,
+      "ssimBefore": 0.7260902732521667,
+      "ssimAfter": 0.7378312742988332
+    },
+    "rejected": [
+      {
+        "path": "/",
+        "viewport": "1440x900",
+        "ssimBefore": 0.8496180612002602,
+        "ssimAfter": 0.848766596441296
+      },
+      {
+        "path": "/",
+        "viewport": "768x900",
+        "ssimBefore": 0.6744519832954009,
+        "ssimAfter": 0.6622680219796427
+      }
+    ]
+  },
+  "guarded": {
+    "allowed": [
+      {
+        "path": "/mobile",
+        "viewport": "1440x900"
+      },
+      {
+        "path": "/mobile",
+        "viewport": "768x900"
+      },
+      {
+        "path": "/mobile",
+        "viewport": "390x844"
+      },
+      {
+        "path": "/agent",
+        "viewport": "1440x900"
+      },
+      {
+        "path": "/agent",
+        "viewport": "768x900"
+      },
+      {
+        "path": "/agent",
+        "viewport": "390x844"
+      },
+      {
+        "path": "/pricing",
+        "viewport": "1440x900"
+      },
+      {
+        "path": "/pricing",
+        "viewport": "768x900"
+      },
+      {
+        "path": "/pricing",
+        "viewport": "390x844"
+      },
+      {
+        "path": "/",
+        "viewport": "390x844"
+      }
+    ],
+    "policy": "Exact measured route and viewport; fallback on all other cases; v3-lab retains unguarded historical experiment; no original requests",
+    "plannedChecks": 113,
+    "plannedPairs": 12
+  }
 }

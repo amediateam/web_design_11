@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/mobile",
+    "viewport": "1440x900"
+  },
+  {
+    "path": "/mobile",
+    "viewport": "768x900"
+  },
+  {
+    "path": "/mobile",
+    "viewport": "390x844"
+  },
+  {
+    "path": "/agent",
+    "viewport": "1440x900"
+  },
+  {
+    "path": "/agent",
+    "viewport": "768x900"
+  },
+  {
+    "path": "/agent",
+    "viewport": "390x844"
+  },
+  {
+    "path": "/pricing",
+    "viewport": "1440x900"
+  },
+  {
+    "path": "/pricing",
+    "viewport": "768x900"
+  },
+  {
+    "path": "/pricing",
+    "viewport": "390x844"
+  },
+  {
+    "path": "/",
+    "viewport": "390x844"
+  }
+]
