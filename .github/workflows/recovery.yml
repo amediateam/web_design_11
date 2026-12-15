@@ -1,4 +1,4 @@
-name: Recovery V3 browser acceptance
+name: Recovery V3 closing acceptance
 on:
   push:
     branches: ['recovery/production-audit']
@@ -7,7 +7,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  recovery:
+  closing:
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
@@ -19,21 +19,24 @@ jobs:
       - run: npm run test
       - run: npm run typecheck
       - run: npm run build
-      - name: Preserve V3 static evidence without repeating requests
+      - name: Preserve full V3 browser archive
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p evidence/generated
-          gh api repos/amediateam/web_design_11/actions/artifacts/16862969816/zip > evidence/generated/v3-static-original.zip
+          gh api repos/amediateam/web_design_11/actions/artifacts/16862948289/zip > evidence/generated/v3-browser-original.zip
+          echo 'bc48736e4f419092b06768756015c5cb2fa00ad21fa8583c87d7557c2482265e  evidence/generated/v3-browser-original.zip' | sha256sum -c -
+          unzip -o evidence/generated/v3-browser-original.zip -d evidence/generated
           echo 'bb5bda7d5d37e937b9660080b86238854614b7c381a72a881157a4857f6adeaf  evidence/generated/v3-static-original.zip' | sha256sum -c -
-          unzip -o evidence/generated/v3-static-original.zip -d evidence/generated
           echo 'ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9  evidence/generated/v2-original.zip' | sha256sum -c -
           echo '85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827  evidence/generated/v1-original.zip' | sha256sum -c -
       - run: npx playwright install chromium --with-deps
-      - run: node scripts/browser-v3.mjs
+      - run: node scripts/final-v3.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: comma-v3-browser-evidence
-          path: evidence/generated/
+          name: comma-v3-closing-evidence
+          path: |
+            evidence/generated/v3-browser-original.zip
+            evidence/generated/closing/
           if-no-files-found: error

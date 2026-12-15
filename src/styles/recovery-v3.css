@@ -1,0 +1,24 @@
+/* Three independently corroborated production declarations. Opt-in only.
+   Layout/menu implementation is independent, not a recovered original controller. */
+html[data-recovery="v3"] {
+ --nav-h: 52px;
+ --bg-page: #fff;
+ --brand-500: #1040f2;
+ background:var(--bg-page);
+}
+html[data-recovery="v3"] .recovery-header {
+ height:var(--nav-h); padding:0 max(4vw,16px); flex-wrap:nowrap;
+ background:var(--bg-page); position:relative; border-bottom:0; z-index:10;
+}
+.recovery-header .brand{font-size:1.5rem; flex-shrink:0;line-height:1}
+.recovery-header .brand span{color:var(--brand-500)}
+.recovery-header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.recovery-header-actions .button{background:var(--brand-500);border-color:var(--brand-500);font-size:.875rem;padding:5px 12px;white-space:nowrap}
+.recovery-header .recovery-menu-toggle{display:none;font-size:.875rem;padding:5px 9px}
+.recovery-header nav{order:0;width:auto}
+@media(max-width:700px){
+ .recovery-header .recovery-menu-toggle{display:block}
+ .recovery-header nav{display:none;position:absolute;top:var(--nav-h);left:0;right:0;width:auto;background:var(--bg-page);padding:12px 16px;border-bottom:1px solid #ddd;max-height:calc(100dvh - var(--nav-h));overflow:auto}
+ .recovery-header nav.is-open{display:grid}
+ .recovery-header .nav-menu{position:static;min-width:0}
+}

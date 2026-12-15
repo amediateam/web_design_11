@@ -1,0 +1,62 @@
+{
+  "run": 49509901070,
+  "commit": "2716054f0425260b7542c9e002b4721ba8dc0430",
+  "artifact": {
+    "id": 16862948289,
+    "bytes": 3662931,
+    "sha256": "bc48736e4f419092b06768756015c5cb2fa00ad21fa8583c87d7557c2482265e",
+    "verified": true,
+    "nestedVerified": 3
+  },
+  "tests": {
+    "unit": 20,
+    "local": 54,
+    "pairs": 12,
+    "passed": true
+  },
+  "independent": {
+    "pngHashes": 24,
+    "diffRGB": 12,
+    "mae": 12,
+    "ssim": 12,
+    "maxSSIMDelta": 1.45e-12,
+    "pixels": 9265440
+  },
+  "metrics": {
+    "meanSSIM": 0.7260902732511082,
+    "meanMAE": 26.820288105117154,
+    "ssimByWidth": {
+      "390": 0.6171729989884078,
+      "768": 0.731319039816014,
+      "1440": 0.8297787809489027
+    }
+  },
+  "tokens": [
+    {
+      "name": "--nav-h",
+      "value": "52px",
+      "scope": "html:root",
+      "runtimeSamples": 12
+    },
+    {
+      "name": "--bg-page",
+      "value": "#fff",
+      "scope": "html:root",
+      "pixelSamples": 12
+    },
+    {
+      "name": "--brand-500",
+      "value": "#1040f2",
+      "scope": "html:root",
+      "pixelSamples": 12
+    }
+  ],
+  "gates": {
+    "baselineBrowser": "PASS",
+    "measurementIntegrity": "PASS",
+    "originalAlgorithm": "HOLD",
+    "motionParity": "HOLD",
+    "visualParity": "HOLD",
+    "candidate": "PENDING"
+  }
+}
