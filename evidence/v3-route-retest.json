@@ -1,0 +1,393 @@
+{
+  "run": 49518143913,
+  "commit": "a0d5d89745a63b4301d1db8b361189882b85abd7",
+  "job": 152450159023,
+  "conclusion": "success",
+  "artifact": {
+    "name": "route-retest",
+    "id": 16867397999,
+    "bytes": 6178687,
+    "sha256": "f53da1e2fdffe51a1284e81ba2c0a1540cc53af263bb32fba430b48de337c5db",
+    "verified": true,
+    "crc": "PASS"
+  },
+  "archiveChain": [
+    {
+      "name": "route-retest",
+      "id": 16867397999,
+      "bytes": 6178687,
+      "sha256": "f53da1e2fdffe51a1284e81ba2c0a1540cc53af263bb32fba430b48de337c5db",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v3-guarded-original.zip",
+      "id": 16865479728,
+      "bytes": 5980757,
+      "sha256": "e513ae79c1cfbbdc56c3cbdb3bbcb747704eed4bd3ad0a4757e16791c94a7965",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v3-closing-original.zip",
+      "id": 16866397875,
+      "bytes": 4821411,
+      "sha256": "fd19bd5d2238cf271f10c45d56ecb275db1a4f8dcd6ea641e5906412ccc04e35",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v3-browser-original.zip",
+      "id": 16862948289,
+      "bytes": 3662931,
+      "sha256": "bc48736e4f419092b06768756015c5cb2fa00ad21fa8583c87d7557c2482265e",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v3-static-original.zip",
+      "id": 16862969816,
+      "bytes": 138756,
+      "sha256": "bb5bda7d5d37e937b9660080b86238854614b7c381a72a881157a4857f6adeaf",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v2-original.zip",
+      "id": 16861963836,
+      "bytes": 44322,
+      "sha256": "ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9",
+      "verified": true,
+      "crc": "PASS"
+    },
+    {
+      "name": "v1-original.zip",
+      "id": 16862466988,
+      "bytes": 3146,
+      "sha256": "85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827",
+      "verified": true,
+      "crc": "PASS"
+    }
+  ],
+  "sourceReport": {
+    "path": "route-retest/acceptance.json",
+    "sha256": "8305934ddfedcb7df1250fd63520adad5274354570dc5fce6c8e4bf6687c5822"
+  },
+  "summary": {
+    "trials": 5,
+    "pass": 5,
+    "errors": 0,
+    "originalRequests": 0,
+    "priorPassed": 112,
+    "priorVisualPairs": 12,
+    "originalFailedCheck": "unmeasured route fallback",
+    "immediateVsSettled": 5,
+    "unitTestsPassed": 20,
+    "PNGHashesVerified": 5,
+    "distinctFallbackPNGHashes": 1
+  },
+  "records": [
+    {
+      "trial": 1,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "home": {
+        "path": "/",
+        "query": "?recovery=v3",
+        "heading": "Make room for life.Let your agent handle the details.",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "mobileHref": "/mobile?recovery=v3",
+      "mobile": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "escape": "false",
+      "modelsHref": "/models?recovery=v3",
+      "immediate": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "fallback": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Model selection",
+        "mode": null,
+        "compact": false,
+        "header": 123.390625,
+        "overflow": false
+      },
+      "fallbackSha256": "c04e3e009ca706e272cc15a5b5756b5d1e930acee1c8db6bd67ff025d430953e",
+      "backHref": "/mobile?recovery=v3",
+      "restored": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "trial": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "home": {
+        "path": "/",
+        "query": "?recovery=v3",
+        "heading": "Make room for life.Let your agent handle the details.",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "mobileHref": "/mobile?recovery=v3",
+      "mobile": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "escape": "false",
+      "modelsHref": "/models?recovery=v3",
+      "immediate": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "fallback": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Model selection",
+        "mode": null,
+        "compact": false,
+        "header": 123.390625,
+        "overflow": false
+      },
+      "fallbackSha256": "c04e3e009ca706e272cc15a5b5756b5d1e930acee1c8db6bd67ff025d430953e",
+      "backHref": "/mobile?recovery=v3",
+      "restored": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "trial": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "home": {
+        "path": "/",
+        "query": "?recovery=v3",
+        "heading": "Make room for life.Let your agent handle the details.",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "mobileHref": "/mobile?recovery=v3",
+      "mobile": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "escape": "false",
+      "modelsHref": "/models?recovery=v3",
+      "immediate": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "fallback": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Model selection",
+        "mode": null,
+        "compact": false,
+        "header": 123.390625,
+        "overflow": false
+      },
+      "fallbackSha256": "c04e3e009ca706e272cc15a5b5756b5d1e930acee1c8db6bd67ff025d430953e",
+      "backHref": "/mobile?recovery=v3",
+      "restored": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "trial": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "home": {
+        "path": "/",
+        "query": "?recovery=v3",
+        "heading": "Make room for life.Let your agent handle the details.",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "mobileHref": "/mobile?recovery=v3",
+      "mobile": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "escape": "false",
+      "modelsHref": "/models?recovery=v3",
+      "immediate": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "fallback": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Model selection",
+        "mode": null,
+        "compact": false,
+        "header": 123.390625,
+        "overflow": false
+      },
+      "fallbackSha256": "c04e3e009ca706e272cc15a5b5756b5d1e930acee1c8db6bd67ff025d430953e",
+      "backHref": "/mobile?recovery=v3",
+      "restored": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "trial": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "home": {
+        "path": "/",
+        "query": "?recovery=v3",
+        "heading": "Make room for life.Let your agent handle the details.",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "mobileHref": "/mobile?recovery=v3",
+      "mobile": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "escape": "false",
+      "modelsHref": "/models?recovery=v3",
+      "immediate": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "fallback": {
+        "path": "/models",
+        "query": "?recovery=v3",
+        "heading": "Model selection",
+        "mode": null,
+        "compact": false,
+        "header": 123.390625,
+        "overflow": false
+      },
+      "fallbackSha256": "c04e3e009ca706e272cc15a5b5756b5d1e930acee1c8db6bd67ff025d430953e",
+      "backHref": "/mobile?recovery=v3",
+      "restored": {
+        "path": "/mobile",
+        "query": "?recovery=v3",
+        "heading": "Mobile agent",
+        "mode": "v3",
+        "compact": true,
+        "header": 52,
+        "overflow": false
+      },
+      "pass": true
+    }
+  ],
+  "diagnosis": {
+    "observed": "In every trial the URL changed to /models before the old Mobile agent heading and compact v3 header were replaced. Awaiting exact URL, heading and settled DOM yielded correct fallback and restoration in all five trials.",
+    "classification": "REPRODUCED_NAVIGATION_READINESS_RACE",
+    "historicalCause": "Strongly supported premature assertion; historical failing observation recorded only a Boolean, so exact historical causal state is not recoverable.",
+    "applicationDefect": "No settled-state defect reproduced in these trials. Transition duration, flicker and broader route/viewport coverage not measured.",
+    "runtimeChanged": false
+  },
+  "limitations": [
+    "Five independent contexts, one viewport, one navigation sequence. Not universal navigation parity.",
+    "Prior 112 successful checks and 12 visual comparisons carried forward, not repeated. Historical failed CI is retained.",
+    "No new original network requests, no new visual comparison experiment, no deployment."
+  ]
+}

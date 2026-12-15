@@ -291,9 +291,12 @@
     "originalMotion": "HOLD",
     "responsiveParity": "HOLD",
     "visualParity": "HOLD",
-    "fullV3Acceptance": "HOLD",
-    "guardedIntegration": "HOLD_ROUTE_RETEST",
-    "guardedVisual": "PASS_SAMPLED"
+    "fullV3Acceptance": "HOLD_ORIGINAL_PARITY",
+    "guardedIntegration": "PASS_SAMPLED",
+    "guardedVisual": "PASS_SAMPLED",
+    "guardedNavigation": "PASS_SAMPLED",
+    "v3ScopedAcceptance": "PASS_SAMPLED",
+    "v4Transition": "NOT_STARTED"
   },
   "candidate": {
     "commit": "e66504716c01798b5ec481233eff23b8c46d1832",
@@ -636,7 +639,59 @@
     "retest": {
       "plannedTrials": 5,
       "rendererChanged": false,
-      "reason": "Previous test used first h1 without route-specific navigation readiness; exact cause not proven. Retest with URL, heading and DOM mode checks."
+      "reason": "Previous test used first h1 without route-specific navigation readiness; exact cause not proven. Retest with URL, heading and DOM mode checks.",
+      "run": 49518143913,
+      "commit": "a0d5d89745a63b4301d1db8b361189882b85abd7",
+      "artifact": {
+        "name": "route-retest",
+        "id": 16867397999,
+        "bytes": 6178687,
+        "sha256": "f53da1e2fdffe51a1284e81ba2c0a1540cc53af263bb32fba430b48de337c5db",
+        "verified": true,
+        "crc": "PASS"
+      },
+      "summary": {
+        "trials": 5,
+        "pass": 5,
+        "errors": 0,
+        "originalRequests": 0,
+        "priorPassed": 112,
+        "priorVisualPairs": 12,
+        "originalFailedCheck": "unmeasured route fallback",
+        "immediateVsSettled": 5,
+        "unitTestsPassed": 20,
+        "PNGHashesVerified": 5,
+        "distinctFallbackPNGHashes": 1
+      },
+      "diagnosis": {
+        "observed": "In every trial the URL changed to /models before the old Mobile agent heading and compact v3 header were replaced. Awaiting exact URL, heading and settled DOM yielded correct fallback and restoration in all five trials.",
+        "classification": "REPRODUCED_NAVIGATION_READINESS_RACE",
+        "historicalCause": "Strongly supported premature assertion; historical failing observation recorded only a Boolean, so exact historical causal state is not recoverable.",
+        "applicationDefect": "No settled-state defect reproduced in these trials. Transition duration, flicker and broader route/viewport coverage not measured.",
+        "runtimeChanged": false
+      },
+      "register": "evidence/v3-route-retest.json",
+      "status": "PASS_SAMPLED"
+    },
+    "measuredAcceptance": {
+      "sourceRun": 49517334692,
+      "baselineDriftPixels": 0,
+      "selectedDriftPixels": 0,
+      "visualNonRegression": 12,
+      "meanMAE": 22.523037383757412,
+      "meanSSIM": 0.7389175598047855,
+      "meanHeaderMAE": 23.91695990650568,
+      "priorSuccessfulChecks": 112,
+      "retestedFailedScenario": {
+        "trials": 5,
+        "pass": 5
+      },
+      "combinedScenarioCoverage": {
+        "passed": 113,
+        "total": 113,
+        "qualification": "Across two runs; not a single 113/113 CI result."
+      },
+      "runtimeFilesUnchangedBetweenRuns": true
     }
   }
 }
