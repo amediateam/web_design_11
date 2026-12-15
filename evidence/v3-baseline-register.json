@@ -1,0 +1,85 @@
+{
+  "baseline": "c093eed9c61169154e0586b137db22ad52400ed9",
+  "sourceArtifact": 16861963836,
+  "integrity": {
+    "v2Sha256": "ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9",
+    "nestedV1Sha256": "85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827",
+    "verified": true
+  },
+  "pending": {
+    "total": 32,
+    "maps": 31,
+    "js": 1,
+    "knownMap404": 22
+  },
+  "graph": {
+    "hero": [
+      "scene",
+      "parts",
+      "home-tasks",
+      "window-bar"
+    ],
+    "parts": [
+      "scene"
+    ],
+    "window-bar": [
+      "scene"
+    ],
+    "duo": [
+      "scene"
+    ],
+    "demos": [
+      "scene"
+    ],
+    "home-tasks": [
+      "preload-helper",
+      "parts"
+    ],
+    "home-tasks-dynamic": [
+      "status-indicator"
+    ],
+    "stage-editor": [],
+    "drag": []
+  },
+  "css": [
+    {
+      "asset": "main-DLK5q_Jq.css",
+      "customProperties": 463,
+      "mediaQueries": 45
+    },
+    {
+      "asset": "scenes-THVBUB5M.css",
+      "customProperties": 366,
+      "mediaQueries": 9
+    },
+    {
+      "asset": "mobile-fSwiXZGj.css",
+      "customProperties": 184,
+      "mediaQueries": 11
+    }
+  ],
+  "homeHtml": {
+    "h1": 1,
+    "h2": 21,
+    "canvas": 0,
+    "svg": 199,
+    "script": 8,
+    "section": 19,
+    "main": 1,
+    "button": 61,
+    "nav": 3,
+    "header": 4,
+    "distinctClasses": 401
+  },
+  "gates": {
+    "baselineIntegrity": "PASS",
+    "staticModuleGraph": "PASS_SAMPLED",
+    "sourceMaps": "HOLD",
+    "originalAlgorithmParity": "HOLD",
+    "originalFramework": "HOLD",
+    "resolvedDesignTokens": "HOLD",
+    "runtimeParity": "HOLD",
+    "responsiveParity": "HOLD",
+    "visualParity": "HOLD"
+  }
+}

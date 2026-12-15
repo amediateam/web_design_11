@@ -9,3 +9,6 @@ Motion AST captures literal selectors, event names, observer/RAF calls and numer
  
 ## Gates
 V2 integrity PASS; V3 CI and runtime evidence pending. Original formula semantics, exact cascade, responsive parity, motion parity, React identification and complete graph remain HOLD. No third-party source copied, no deployment. Original screenshots only diagnostic; no pixel-perfect claims.
+
+## V2 reinspection register
+See evidence/v3-baseline-register.json for exact observed import relationships, 32 pending targets, verified nested artifact digests and measured HTML/CSS facts. Main CSS: 463 distinct custom-property names and 45 media queries; Scenes: 366/9; Mobile: 184/11. Home initial HTML: 199 SVGs, zero canvas, 61 buttons, 19 sections and 401 distinct classes. Runtime-created canvases not ruled out. V3 run 49509580350 is associated with executable commit 667040c1ca54bae5f7a8a68ad6eae86d9a2ce63f. At this checkpoint install, unit tests, typecheck, build and V2/V1 artifact preservation steps succeeded; audit/browser/artifact acceptance not yet available. This evidence-only commit does not change tested executable code.
