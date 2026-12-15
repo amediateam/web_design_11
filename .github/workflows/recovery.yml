@@ -1,10 +1,11 @@
-name: Recovery V1
+name: Recovery V2
 on:
   push:
     branches: ['recovery/production-audit']
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   scaffold:
     runs-on: ubuntu-latest
@@ -20,15 +21,24 @@ jobs:
       - run: npm run build
   public-evidence:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/audit.mjs
+      - run: npm install --no-audit --no-fund
+      - name: Preserve exact V1 artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p evidence/generated
+          gh api repos/amediateam/web_design_11/actions/artifacts/16862466988/zip > evidence/generated/v1-original.zip
+          echo '85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827  evidence/generated/v1-original.zip' | sha256sum -c -
+          unzip -p evidence/generated/v1-original.zip production-audit.json > evidence/generated/v1-production-audit.json
+      - run: node scripts/audit-v2.mjs evidence/generated/v1-production-audit.json
       - uses: actions/upload-artifact@v4
         with:
-          name: comma-v1-production-audit
-          path: evidence/generated/production-audit.json
+          name: comma-v2-production-analysis
+          path: evidence/generated/
           if-no-files-found: error

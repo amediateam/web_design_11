@@ -1,0 +1,10 @@
+import {useState} from 'react';
+import {Link} from 'react-router-dom';
+import profiles from '../config/page-profiles.json';
+type Profile={title:string;intro:string;sections:string[];demo?:string[];filter?:boolean;links?:string[][]};
+const registry:Record<string,Profile>=profiles;
+function ResourceLink({href,label}:{href:string;label:string}){return href.startsWith('/')?<Link to={href}>{label}</Link>:<a href={href}>{label}</a>}
+function Sections({profile}:{profile:Profile}){const [query,setQuery]=useState('');const items=profile.sections.filter(s=>s.toLowerCase().includes(query.toLowerCase()));return <section><h2>Topics</h2>{profile.filter&&<label>Filter topics <input value={query} onChange={e=>setQuery(e.target.value)}/></label>}<div className="cards">{items.map(s=><article key={s}><h3>{s}</h3></article>)}</div>{!items.length&&<p role="status">No matching topics</p>}</section>}
+function Demo({steps}:{steps:string[]}){const [active,setActive]=useState(0);return <section><h2>Illustrative workflow</h2><p>Local simulation only; no agent or external account is connected.</p><div className="switches" role="group" aria-label="Workflow steps">{steps.map((step,i)=><button key={step} aria-pressed={i===active} onClick={()=>setActive(i)}>{i+1}. {step}</button>)}</div><article className="demo" aria-live="polite"><h3>{steps[active]}</h3><p>Step {active+1} of {steps.length}</p></article></section>}
+// TODO: inferred from build — independent UI based on observed public topics; original visual and runtime parity HOLD.
+export default function ObservedPage({path}:{path:string}){const profile=registry[path];if(!profile)return <main><h1>Unavailable</h1></main>;return <main><section className="hero"><p className="eyebrow">Independent recovery · observed topics</p><h1>{profile.title}</h1><p>{profile.intro}</p><a className="button" href={'https://comma.surf'+path}>Original page</a></section><Sections profile={profile}/>{profile.demo&&<Demo steps={profile.demo}/>} {profile.links&&<section><h2>Resources</h2><div className="actions">{profile.links.map(([label,href])=><ResourceLink key={href} href={href} label={label}/>)}</div></section>}</main>}

@@ -1,0 +1,27 @@
+{
+  "run": 49507329599,
+  "commit": "8cfa82acf7b5dd52607cb68bb346e73f216a95fd",
+  "artifactId": 16862466988,
+  "artifact": "comma-v1-production-audit",
+  "artifactSha256": "85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827",
+  "artifactBytes": 3146,
+  "verified": true,
+  "tests": {
+    "pass": 6,
+    "fail": 0
+  },
+  "jobs": {
+    "scaffold": "success",
+    "public-evidence": "success"
+  },
+  "requests": 47,
+  "html200": 17,
+  "assets200": 14,
+  "js": 4,
+  "css": 10,
+  "metadata200": 2,
+  "map404": 14,
+  "edges": 98,
+  "validMaps": 0,
+  "halted": null
+}

@@ -1,0 +1,31 @@
+{
+  "repository": "AFK-surf/Comma",
+  "commit": "ae409afd9de8e446ed07c28b7831424a1cdc8b2e",
+  "tree": "d03cd8562dbd4d6d78e0732b97434a0007e3070a",
+  "recursiveEntries": 16859,
+  "truncated": false,
+  "marketingNameMatches": [
+    "clients/pion/packages/comma_app_state/src/settings_landing_test.pion",
+    "resources/salix-system-files/skills/website-manager"
+  ],
+  "webClient": {
+    "path": "clients/apps/web",
+    "entrypoints": [
+      "index.html",
+      "task-panel.html",
+      "share.html",
+      "collab.html"
+    ],
+    "plugins": [
+      "React",
+      "Tailwind CSS",
+      "i18n",
+      "native capability artifacts",
+      "public share routes",
+      "mini app routes"
+    ],
+    "classification": "AGENT_APP_NOT_PROVEN_MARKETING"
+  },
+  "sourceImported": false,
+  "license": "AGPL-3.0 upstream; no upstream code copied"
+}

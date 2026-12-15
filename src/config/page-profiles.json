@@ -1,0 +1,262 @@
+{
+  "/agent": {
+    "title": "Salix agent harness",
+    "intro": "A persistent runtime coordinates background work and invokes models as needed.",
+    "sections": [
+      "Runtime and workers",
+      "Event-driven loops",
+      "Task review"
+    ],
+    "demo": [
+      "Monitor an event",
+      "Start a task",
+      "Review a proposed result"
+    ]
+  },
+  "/models": {
+    "title": "Model selection",
+    "intro": "Choose built-in models, provider credentials or a supported subscription; configure chat and task models separately.",
+    "sections": [
+      "Built-in models",
+      "Provider API keys",
+      "Existing AI subscriptions"
+    ],
+    "demo": [
+      "Router model",
+      "Task model",
+      "Provider profile"
+    ]
+  },
+  "/mobile": {
+    "title": "Mobile agent",
+    "intro": "Manage delegated tasks and review decisions from a phone.",
+    "sections": [
+      "Chat and attachments",
+      "Task status",
+      "Mobile notifications"
+    ],
+    "demo": [
+      "Send a request",
+      "Review options",
+      "Track progress"
+    ]
+  },
+  "/mentions": {
+    "title": "Linear delegation",
+    "intro": "Delegate an issue through a mention and follow its progress within the issue tracker.",
+    "sections": [
+      "Issue comments",
+      "Task delegation",
+      "Review handoff"
+    ],
+    "demo": [
+      "To do",
+      "In progress",
+      "In review"
+    ]
+  },
+  "/messages": {
+    "title": "Messaging channels",
+    "intro": "Use a supported chat channel to send work and receive a response.",
+    "sections": [
+      "Telegram",
+      "iMessage",
+      "Signal"
+    ],
+    "demo": [
+      "Send a file",
+      "Request a comparison",
+      "Read a response"
+    ]
+  },
+  "/proactive": {
+    "title": "Proactive assistance",
+    "intro": "Connected sources can surface items needing attention and prepare a daily briefing.",
+    "sections": [
+      "Connected sources",
+      "Daily routines",
+      "Suggested actions"
+    ],
+    "demo": [
+      "Incoming item",
+      "Attention needed",
+      "Review next step"
+    ]
+  },
+  "/automations": {
+    "title": "Event-driven automation",
+    "intro": "A Loop monitors a condition and triggers the agent when it becomes relevant.",
+    "sections": [
+      "Condition",
+      "Loop",
+      "Task"
+    ],
+    "demo": [
+      "Watch a repository",
+      "Match an update",
+      "Notify for review"
+    ]
+  },
+  "/self-host": {
+    "title": "Self-hosting",
+    "intro": "Run the open-source agent on managed infrastructure using its official setup guide.",
+    "sections": [
+      "Docker Compose",
+      "Storage and database",
+      "Configuration and maintenance"
+    ],
+    "links": [
+      [
+        "Upstream source",
+        "https://github.com/AFK-surf/Comma"
+      ],
+      [
+        "Official docs",
+        "https://comma.surf/docs"
+      ]
+    ]
+  },
+  "/enterprise": {
+    "title": "Enterprise workspaces",
+    "intro": "The product describes hosted and self-managed options for teams.",
+    "sections": [
+      "Work across apps",
+      "Team operations",
+      "Deployment choices"
+    ],
+    "links": [
+      [
+        "Official enterprise information",
+        "https://comma.surf/enterprise"
+      ],
+      [
+        "Pricing",
+        "/pricing"
+      ]
+    ]
+  },
+  "/pricing": {
+    "title": "Plans and pricing",
+    "intro": "Plan categories were observed; live billing details and prices are not replicated.",
+    "sections": [
+      "Free",
+      "Pro",
+      "Enterprise",
+      "Teams"
+    ],
+    "links": [
+      [
+        "Current prices",
+        "https://comma.surf/pricing"
+      ]
+    ]
+  },
+  "/blog": {
+    "title": "Engineering and product articles",
+    "intro": "Browse the types of content published by the product team. Article content stays on the original site.",
+    "sections": [
+      "Guides",
+      "Engineering",
+      "Personal Agents",
+      "Product"
+    ],
+    "filter": true,
+    "links": [
+      [
+        "Original article directory",
+        "https://comma.surf/blog"
+      ]
+    ]
+  },
+  "/docs": {
+    "title": "Documentation",
+    "intro": "The observed documentation index is organized around onboarding, agent workflows, Salix and self-hosting.",
+    "sections": [
+      "Get started",
+      "Agent",
+      "Salix",
+      "Self-host"
+    ],
+    "filter": true,
+    "links": [
+      [
+        "Official documentation",
+        "https://comma.surf/docs"
+      ]
+    ]
+  },
+  "/integrations": {
+    "title": "Integration directory",
+    "intro": "Connected apps, messaging channels and coding agents are distinct integration categories.",
+    "sections": [
+      "Apps",
+      "Channels",
+      "Coding agents"
+    ],
+    "filter": true,
+    "links": [
+      [
+        "Original directory",
+        "https://comma.surf/integrations"
+      ]
+    ]
+  },
+  "/skills": {
+    "title": "Reusable agent skills",
+    "intro": "Define instructions and examples for repeatable workflows.",
+    "sections": [
+      "Built-in skills",
+      "Saved workflows",
+      "Imported skills"
+    ],
+    "demo": [
+      "Select a workflow",
+      "Provide input",
+      "Review the result"
+    ]
+  },
+  "/download": {
+    "title": "Download options",
+    "intro": "Desktop and mobile versions are listed on the official download page.",
+    "sections": [
+      "macOS",
+      "Windows",
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "links": [
+      [
+        "Official downloads",
+        "https://comma.surf/download"
+      ],
+      [
+        "Web app",
+        "https://app.comma.surf/"
+      ]
+    ]
+  },
+  "/support": {
+    "title": "Help and support",
+    "intro": "Use official support channels for account, subscription or technical questions.",
+    "sections": [
+      "Account",
+      "Billing",
+      "Technical issues"
+    ],
+    "links": [
+      [
+        "Official support form",
+        "https://comma.surf/support"
+      ],
+      [
+        "Documentation",
+        "/docs"
+      ],
+      [
+        "GitHub issues",
+        "https://github.com/AFK-surf/Comma/issues"
+      ]
+    ]
+  }
+}
