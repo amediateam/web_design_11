@@ -1,0 +1,258 @@
+{
+  "sourceArtifact": 16861963836,
+  "classification": "OBSERVED_ASSET_EXPORTS; proposed paths are not recovered implementations",
+  "modules": [
+    {
+      "asset": "preload-helper-zJ_50EbN.js",
+      "exports": "t",
+      "proposedPath": "runtime/preload",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "locales-BzZ0M_zd.js",
+      "exports": "n,t",
+      "proposedPath": "i18n/locales",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "main-DKu5HGqx.js",
+      "exports": "i,n,r,t",
+      "proposedPath": "app/bootstrap",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "blog-list-CtIXHjB6.js",
+      "exports": "",
+      "proposedPath": "features/blog/list",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "analytics-D3JVNgyh.js",
+      "exports": "captureWebsiteContact,captureWebsiteDownload,mountWebsiteAnalytics",
+      "proposedPath": "services/analytics",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "de-CEPnEdWx.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/de",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "es-BD98CdmP.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/es",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "fr-D8F1qFQ-.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/fr",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "ja-DV3Un2Op.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/ja",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "ko-B7eZH3YJ.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/ko",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "zh-CN-D3dWAzV4.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/zh-CN",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "zh-TW-DB358KHf.js",
+      "exports": "53 exports",
+      "proposedPath": "i18n/zh-TW",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "pricing-BiKfVOlY.js",
+      "exports": "showPeriod",
+      "proposedPath": "features/pricing",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "agent-BS9JvVJJ.js",
+      "exports": "mount",
+      "proposedPath": "features/agent",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "board-bTvzaDSB.js",
+      "exports": "mount",
+      "proposedPath": "features/board",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "hero-B-hjo1Lu.js",
+      "exports": "mount",
+      "proposedPath": "features/hero",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "proactive-CFprUzEk.js",
+      "exports": "mount",
+      "proposedPath": "features/proactive",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "recorder-D9QSTWKS.js",
+      "exports": "mount",
+      "proposedPath": "features/recorder",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "routines-dueVXoPY.js",
+      "exports": "mount",
+      "proposedPath": "features/routines",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "nav-logo-DaY2bpSq.js",
+      "exports": "mountNavLogo",
+      "proposedPath": "components/nav-logo",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "docs-DRUek86R.js",
+      "exports": "mountDocs",
+      "proposedPath": "features/docs",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "stage-editor-Cz6qXGjM.js",
+      "exports": "mountStageEditor",
+      "proposedPath": "features/stage-editor",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "run-C0PCluN2.js",
+      "exports": "playFirstStart",
+      "proposedPath": "features/first-start",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "drag-CE0DGtJH.js",
+      "exports": "mountWindowDrag",
+      "proposedPath": "runtime/window-drag",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "work-window-CwLoSAIP.js",
+      "exports": "playWorkWindow",
+      "proposedPath": "features/work-window",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "learn-window-DKUf3TDF.js",
+      "exports": "playLearnWindow",
+      "proposedPath": "features/learn-window",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "figures-0Gzzwtb0.js",
+      "exports": "startTeamsFigures",
+      "proposedPath": "features/teams/figures",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "loop-DeHvkNhh.js",
+      "exports": "runTeamsLoop",
+      "proposedPath": "features/teams/loop",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "duo-Dq3nRSQW.js",
+      "exports": "runDuoGallery",
+      "proposedPath": "features/gallery",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "demos-Cl3WmvlN.js",
+      "exports": "enterMobileParts,playMobileDemos",
+      "proposedPath": "features/mobile",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "issue-story-DTczDJxZ.js",
+      "exports": "playIssueStory",
+      "proposedPath": "features/issue-story",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "story-DoHQlOCr.js",
+      "exports": "playStories",
+      "proposedPath": "features/stories",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "models-C1ZZHyk_.js",
+      "exports": "mountModels",
+      "proposedPath": "features/models",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "skills-C5_BHv9M.js",
+      "exports": "mountSkills",
+      "proposedPath": "features/skills",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "not-found-D5maLExZ.js",
+      "exports": "mountNotFoundPile",
+      "proposedPath": "features/not-found",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "scene-ZXYXVWLk.js",
+      "exports": "a,i,n,o,r,t",
+      "proposedPath": "runtime/scene",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "parts-DO0iOfqQ.js",
+      "exports": "a,c,d,f,i,l,n,o,r,s,t,u",
+      "proposedPath": "runtime/parts",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "home-tasks-4Kjp-QYe.js",
+      "exports": "t",
+      "proposedPath": "features/home-tasks",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "window-bar-b5QnHAAf.js",
+      "exports": "a,i,n,r,t",
+      "proposedPath": "components/window-bar",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "sections-D3NP-zYD.js",
+      "exports": "i,n,r,t",
+      "proposedPath": "runtime/sections",
+      "status": "OBSERVED_AST"
+    },
+    {
+      "asset": "blog-PrLnSchW.js",
+      "exports": "",
+      "proposedPath": "features/blog/runtime",
+      "status": "OBSERVED_AST"
+    }
+  ],
+  "pending": [
+    {
+      "asset": "status-indicator-BIkTtsKK.js",
+      "status": "DISCOVERED_NOT_FETCHED"
+    }
+  ]
+}

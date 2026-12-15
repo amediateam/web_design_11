@@ -1,0 +1,84 @@
+{
+  "run": 49507902446,
+  "testedCommit": "8697162e02b1942b9c4a690dca4826e5afbc553e",
+  "artifact": {
+    "id": 16861963836,
+    "name": "comma-v2-production-analysis",
+    "bytes": 44322,
+    "sha256": "ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9",
+    "verified": true,
+    "files": [
+      "v1-original.zip",
+      "v1-production-audit.json",
+      "v2-analysis.json"
+    ],
+    "nestedV1Verified": true
+  },
+  "jobs": {
+    "scaffold": "success",
+    "public-evidence": "success"
+  },
+  "tests": {
+    "pass": 12,
+    "fail": 0
+  },
+  "typecheck": "PASS",
+  "build": "PASS",
+  "production": {
+    "requests": 80,
+    "http200": 72,
+    "http404": 8,
+    "matchingV1": 33,
+    "validMaps": 0,
+    "priorMap404": 14,
+    "cumulativeDistinctMap404": 22,
+    "astFiles": 41,
+    "cssFiles": 12,
+    "htmlFiles": 17,
+    "edges": 286,
+    "distinctEdges": 270,
+    "edgeTypes": {
+      "candidate-string": 85,
+      "html-asset": 85,
+      "map-candidate": 53,
+      "dynamic": 32,
+      "static": 31
+    },
+    "sitemapPaths": 896,
+    "remaining": 32,
+    "halted": null,
+    "assetBytes": 1718425,
+    "parseDiagnostics": 0,
+    "functions": 4435,
+    "classes": 69,
+    "eventListenerCalls": 243,
+    "domQueryCalls": 546,
+    "fetchCalls": 4,
+    "dynamicImportCalls": 32,
+    "cssRuleCountsSummed": 5768,
+    "cssDeclarations": 22240,
+    "distinctCustomPropertyNames": 1023,
+    "distinctMediaQueries": 53
+  },
+  "gates": {
+    "v1Integrity": "PASS",
+    "v2StaticEvidence": "PASS_SAMPLED",
+    "moduleInventory": "PASS_SAMPLED",
+    "localBuild": "PASS",
+    "originalFramework": "HOLD",
+    "sourceMaps": "HOLD",
+    "graphCompleteness": "HOLD",
+    "originalFunctionSemantics": "HOLD",
+    "originalApiContract": "HOLD",
+    "browserBehavior": "HOLD",
+    "visualParity": "HOLD",
+    "fullRoutes": "HOLD"
+  },
+  "notes": [
+    "Counts are syntactic, including third-party code; not recovered business modules.",
+    "All 17 HTML profiles contain one h1; Vite lazy DOM mount architecture strongly suggested, React not confirmed.",
+    "31 literal dynamic imports in main; one in home-tasks. status-indicator-BIkTtsKK.js discovered but not fetched. 32 queue entries pending, including map candidates.",
+    "Sitemap lists 896 paths; 7 locale prefixes each with 112 paths; not individually validated.",
+    "No original source bytes copied or published."
+  ]
+}
