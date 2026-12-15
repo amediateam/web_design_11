@@ -1,4 +1,4 @@
-name: Recovery V3 guarded acceptance
+name: Recovery V3 targeted route acceptance
 on:
   push:
     branches: ['recovery/production-audit']
@@ -7,9 +7,9 @@ permissions:
   contents: read
   actions: read
 jobs:
-  closing:
+  route-retest:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,26 +19,22 @@ jobs:
       - run: npm run test
       - run: npm run typecheck
       - run: npm run build
-      - name: Preserve full V3 closing archive
+      - name: Preserve exact guarded archive
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p evidence/generated
-          gh api repos/amediateam/web_design_11/actions/artifacts/16866397875/zip > evidence/generated/v3-closing-original.zip
+          gh api repos/amediateam/web_design_11/actions/artifacts/16865479728/zip > evidence/generated/v3-guarded-original.zip
+          echo 'e513ae79c1cfbbdc56c3cbdb3bbcb747704eed4bd3ad0a4757e16791c94a7965  evidence/generated/v3-guarded-original.zip' | sha256sum -c -
+          unzip -o evidence/generated/v3-guarded-original.zip -d evidence/generated
           echo 'fd19bd5d2238cf271f10c45d56ecb275db1a4f8dcd6ea641e5906412ccc04e35  evidence/generated/v3-closing-original.zip' | sha256sum -c -
-          unzip -o evidence/generated/v3-closing-original.zip -d evidence/generated
-          echo 'bc48736e4f419092b06768756015c5cb2fa00ad21fa8583c87d7557c2482265e  evidence/generated/v3-browser-original.zip' | sha256sum -c -
-          unzip -o evidence/generated/v3-browser-original.zip -d evidence/generated
-          echo 'bb5bda7d5d37e937b9660080b86238854614b7c381a72a881157a4857f6adeaf  evidence/generated/v3-static-original.zip' | sha256sum -c -
-          echo 'ddafa379f643d3d759053762a1fe40514c100d4fd8a5e29c608d4f1eb85c32a9  evidence/generated/v2-original.zip' | sha256sum -c -
-          echo '85f2a15d21699647ac0b7d64365bcadf7052b1e6993bc2fedbc709c46de49827  evidence/generated/v1-original.zip' | sha256sum -c -
       - run: npx playwright install chromium --with-deps
-      - run: node scripts/guarded-v3.mjs
+      - run: node scripts/guarded-route-acceptance.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: comma-v3-guarded-evidence
+          name: comma-v3-route-retest-evidence
           path: |
-            evidence/generated/v3-closing-original.zip
-            evidence/generated/guarded/
+            evidence/generated/v3-guarded-original.zip
+            evidence/generated/route-retest/
           if-no-files-found: error

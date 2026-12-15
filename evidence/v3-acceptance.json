@@ -292,7 +292,8 @@
     "responsiveParity": "HOLD",
     "visualParity": "HOLD",
     "fullV3Acceptance": "HOLD",
-    "guardedIntegration": "PENDING_CI"
+    "guardedIntegration": "HOLD_ROUTE_RETEST",
+    "guardedVisual": "PASS_SAMPLED"
   },
   "candidate": {
     "commit": "e66504716c01798b5ec481233eff23b8c46d1832",
@@ -600,6 +601,42 @@
       "meanMAE": 22.523037383757412,
       "meanSSIM": 0.73891755980506,
       "meanHeaderMAE": 23.91695990650568
+    },
+    "artifact": {
+      "id": 16865479728,
+      "bytes": 5980757,
+      "sha256": "e513ae79c1cfbbdc56c3cbdb3bbcb747704eed4bd3ad0a4757e16791c94a7965",
+      "verified": true
+    },
+    "summary": {
+      "checks": 113,
+      "pass": 112,
+      "comparisons": 12,
+      "integrity": 12,
+      "tokenPass": 10,
+      "headerImproved": 10,
+      "fullMAEImproved": 10,
+      "fullSSIMImproved": 10,
+      "baselineIdentical": 12,
+      "errors": 0,
+      "originalRequests": 0,
+      "approved": 10,
+      "fallback": 2,
+      "selectedIdentical": 12,
+      "noRegression": 12
+    },
+    "independent": {
+      "hashchecks": 48,
+      "metricSets": 72,
+      "maxError": 1.4421797089880783e-12,
+      "baselineDriftPixels": 0,
+      "selectedDriftPixels": 0
+    },
+    "failedCheck": "unmeasured route fallback",
+    "retest": {
+      "plannedTrials": 5,
+      "rendererChanged": false,
+      "reason": "Previous test used first h1 without route-specific navigation readiness; exact cause not proven. Retest with URL, heading and DOM mode checks."
     }
   }
 }
