@@ -1,0 +1,65 @@
+{
+  "run": 49509580350,
+  "commit": "667040c1ca54bae5f7a8a68ad6eae86d9a2ce63f",
+  "artifact": {
+    "id": 16862969816,
+    "sha256": "bb5bda7d5d37e937b9660080b86238854614b7c381a72a881157a4857f6adeaf",
+    "bytes": 138756,
+    "verified": true
+  },
+  "tests": {
+    "pass": 20,
+    "fail": 0
+  },
+  "typecheck": "PASS",
+  "build": "PASS",
+  "production": {
+    "requests": 90,
+    "status200": 58,
+    "status404": 32,
+    "remainingV2": 32,
+    "attemptedV2": 32,
+    "prior404Retried": 0,
+    "queued": 0,
+    "halted": null,
+    "validMaps": 0,
+    "matchingV2": 57,
+    "js": 42,
+    "css": 12,
+    "html": 4,
+    "tokenDeclarations": 2123,
+    "keyframes": 76,
+    "apiCalls": {
+      "requestAnimationFrame": 43,
+      "cancelAnimationFrame": 23,
+      "IntersectionObserver": 24,
+      "ResizeObserver": 16,
+      "animate": 36,
+      "setTimeout": 60,
+      "setInterval": 4,
+      "setPointerCapture": 6,
+      "releasePointerCapture": 3
+    }
+  },
+  "statusIndicator": {
+    "export": "StatusIndicator",
+    "eventNames": [
+      "resize",
+      "pointerdown",
+      "pointermove",
+      "pointerup",
+      "pointercancel",
+      "lostpointercapture",
+      "click",
+      "keydown"
+    ]
+  },
+  "gates": {
+    "staticAudit": "PASS_SAMPLED",
+    "queue": "PASS",
+    "browser": "HOLD",
+    "algorithmParity": "HOLD",
+    "visualParity": "HOLD"
+  },
+  "failure": "Playwright does not support chromium on ubuntu26.04-x64; browser step skipped; runner pinned to ubuntu-24.04; reuse static archive"
+}
