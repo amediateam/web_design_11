@@ -1,0 +1,3 @@
+import { Link } from 'react-router-dom';
+import routes from '../config/routes.json';
+export default function SiteHeader(){return <header><Link className="brand" to="/">comma<span>,</span></Link><nav aria-label="Main navigation">{['Product','Main','Resources'].map(g=><details key={g}><summary>{g==='Main'?'Company':g}</summary><div className="nav-menu">{routes.filter(r=>r.group===g).map(r=><Link key={r.path} to={r.path} onClick={e=>e.currentTarget.closest('details')?.removeAttribute('open')}>{r.label}</Link>)}</div></details>)}</nav><a className="button" href="https://app.comma.surf/">Get started</a></header>}

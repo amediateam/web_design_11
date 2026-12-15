@@ -1,0 +1,2 @@
+// TODO: inferred from build — replace only with observed page structure.
+export default function RoutePlaceholder({label,source}:{label:string;source:string}){return <main><section><p className="eyebrow">Recovery pending · HOLD</p><h1>{label}</h1><p>The public URL was observed. Original components and page behavior are not yet recovered.</p><a href={source}>Open original page</a></section></main>}

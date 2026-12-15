@@ -1,0 +1,1 @@
+export default function Faq(){return <section><h2>FAQ</h2><details><summary>Is this the real agent?</summary><p>No. This is a separate frontend recovery prototype.</p></details><details><summary>Where can I see the official product?</summary><p><a href="https://comma.surf/">Visit the original website.</a></p></details></section>}

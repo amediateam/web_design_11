@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {htmlAssets,mapCandidates,jsImports} from '../scripts/discovery.mjs';
+test('discover scripts, styles and preload',()=>assert.deepEqual(htmlAssets('<script type="module" src="/a.js"></script><link rel="stylesheet" href="/b.css"><link rel="canonical" href="/">','https://comma.surf/'),['https://comma.surf/a.js','https://comma.surf/b.css']));
+test('discover source map headers and comments',()=>assert.deepEqual(mapCandidates('//# sourceMappingURL=explicit.map',new Headers({'SourceMap':'header.map'}),'https://comma.surf/a.js'),['https://comma.surf/header.map','https://comma.surf/explicit.map','https://comma.surf/a.js.map']));
+test('discover relative imports',()=>assert.deepEqual(jsImports('import("./a.js");export {x} from "./b.js"','https://comma.surf/assets/main.js'),['https://comma.surf/assets/a.js','https://comma.surf/assets/b.js']));

@@ -1,0 +1,5 @@
+import {useState} from 'react';
+const scenarios={Trips:['Travel changes','Hotel research','Packing checklist','Itinerary'],Home:['Household routine','Document lookup','Shopping list','Appointments'],Money:['Spending summary','Subscriptions','Expense report','Bill reminder'],People:['Birthdays','Invitations','Follow-ups','Dinner planning'],Inbox:['Triage','Draft reply','Mail preferences','File search']} as const;
+type Category=keyof typeof scenarios;
+// TODO: inferred from build — static demos, no live operations.
+export default function UseCases(){const [category,setCategory]=useState<Category>('Trips');return <section><h2>Everyday tasks</h2><div className="switches" role="group" aria-label="Examples">{(Object.keys(scenarios) as Category[]).map(c=><button key={c} aria-pressed={c===category} onClick={()=>setCategory(c)}>{c}</button>)}</div><div className="cards">{scenarios[category].map((s,i)=><article key={s}><small>Example {i+1} · simulated</small><h3>{s}</h3><p>Illustrative workflow. No external action is performed.</p></article>)}</div></section>}

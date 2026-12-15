@@ -1,0 +1,121 @@
+[
+  {
+    "path": "/",
+    "label": "Home",
+    "group": "Product",
+    "source": "https://comma.surf/",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/agent",
+    "label": "Agent Harness",
+    "group": "Product",
+    "source": "https://comma.surf/agent",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/models",
+    "label": "Models",
+    "group": "Product",
+    "source": "https://comma.surf/models",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/mobile",
+    "label": "Mobile",
+    "group": "Product",
+    "source": "https://comma.surf/mobile",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/mentions",
+    "label": "Mentions",
+    "group": "Product",
+    "source": "https://comma.surf/mentions",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/messages",
+    "label": "Messages",
+    "group": "Product",
+    "source": "https://comma.surf/messages",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/proactive",
+    "label": "Proactive",
+    "group": "Product",
+    "source": "https://comma.surf/proactive",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/automations",
+    "label": "Automations",
+    "group": "Product",
+    "source": "https://comma.surf/automations",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/self-host",
+    "label": "Self-host",
+    "group": "Product",
+    "source": "https://comma.surf/self-host",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/enterprise",
+    "label": "Enterprise",
+    "group": "Main",
+    "source": "https://comma.surf/enterprise",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/pricing",
+    "label": "Pricing",
+    "group": "Main",
+    "source": "https://comma.surf/pricing",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/blog",
+    "label": "Blog",
+    "group": "Resources",
+    "source": "https://comma.surf/blog",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/docs",
+    "label": "Docs",
+    "group": "Resources",
+    "source": "https://comma.surf/docs",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/integrations",
+    "label": "Integrations",
+    "group": "Resources",
+    "source": "https://comma.surf/integrations",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/skills",
+    "label": "Skills",
+    "group": "Resources",
+    "source": "https://comma.surf/skills",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/download",
+    "label": "Download",
+    "group": "Resources",
+    "source": "https://comma.surf/download",
+    "status": "OBSERVED_URL"
+  },
+  {
+    "path": "/support",
+    "label": "Support",
+    "group": "Resources",
+    "source": "https://comma.surf/support",
+    "status": "OBSERVED_URL"
+  }
+]

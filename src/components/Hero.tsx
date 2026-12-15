@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function Hero(){return <section className="hero"><p className="eyebrow">Personal AI · recovery prototype</p><h1>Make room for life.<br/><em>Let your agent handle the details.</em></h1><p>A local demonstration of the public marketing experience.</p><div className="actions"><a className="button" href="https://app.comma.surf/">Open original app</a><Link className="button secondary" to="/download">Download options</Link></div></section>}
